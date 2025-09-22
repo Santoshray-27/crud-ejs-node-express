@@ -1,0 +1,46 @@
+<!-- Create a home page in which create user button and view user shows -->
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Responsive meta tags and character encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/style/style.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Home</title>
+</head>
+<body class="bg-gradient-to-br from-indigo-900 via-blue-900 to-gray-900 min-h-screen text-gray-100">
+    <!-- Main container centers content -->
+    <div class="flex flex-col items-center justify-center min-h-screen">
+        <!-- Logo/Image at the top -->
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+             alt="User Management Logo"
+             class="w-24 h-24 mb-6 drop-shadow-lg rounded-full border-4 border-yellow-400">
+        <!-- Page Heading -->
+        <h1 class="text-4xl font-extrabold text-yellow-400 mb-2 tracking-tight">User Management</h1>
+        <p class="text-lg text-gray-300 mb-8">Create and view users easily</p>
+        <!-- Action buttons with icons -->
+        <div class="flex space-x-6">
+            <!-- Create User Button -->
+            <a href="/create"
+               class="flex items-center gap-2 bg-indigo-700 hover:bg-yellow-400 hover:text-indigo-900 text-white font-semibold py-3 px-6 rounded-lg shadow-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828817.png"
+                     alt="Create Icon"
+                     class="w-6 h-6">
+                Create User
+            </a>
+            <!-- View Users Button -->
+            <a href="/view"
+               class="flex items-center gap-2 bg-yellow-400 hover:bg-indigo-700 hover:text-yellow-400 text-indigo-900 font-semibold py-3 px-6 rounded-lg shadow-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+                <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png"
+                     alt="View Icon"
+                     class="w-6 h-6">
+                View Users
+            </a>
+        </div>
+        
+    </div>  
+</body>
+</html>
